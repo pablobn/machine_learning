@@ -1,3 +1,4 @@
 vehicles.csv
 .venv/
 .ipynb_checkpoints/
+.DS_Store

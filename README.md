@@ -1,17 +1,16 @@
 # Machine Learning Methods – exercise projects
 
-| Project | Notebook | Dataset |
+Each folder has the notebooks of one exercise project and the data they use.
+
+| Folder | Notebooks | Dataset |
 |---|---|---|
-| 1 – Linear regression | `linearregression_project_1.ipynb` | Craigslist used cars (regression, target `price`) |
-| 2 – Logistic regression | `logisticregression_project_2.ipynb` | HR Analytics – job change (classification, target `target`) |
-| 3 – SVM (regression) | `svm_project_3_regression.ipynb` | Craigslist used cars |
-| 3 – SVM (classification) | `svm_project_3_classification.ipynb` | HR Analytics – job change |
-| 4 – Decision Tree | `decisiontree_project_4.ipynb` (tree saved in `dt_hr_tree_limited.svg`) | HR Analytics – job change |
-| 4 – Random Forest | `randomforest_project_4.ipynb` | HR Analytics – job change |
-| 5 – KNN (step 1) | `knn_project_5_classification1.ipynb` | Pima Indians Diabetes (classification, target `Outcome`) |
-| 5 – KNN (step 2) | `knn_project_5_classification2.ipynb` | HR Analytics – job change (sample of 3000 rows) |
+| `exercise_project_1/` | Linear regression | Craigslist used cars (target `price`) |
+| `exercise_project_2/` | Logistic regression | HR Analytics – job change (target `target`) |
+| `exercise_project_3/` | SVM regression and classification | Craigslist used cars / HR Analytics |
+| `exercise_project_4/` | Decision tree (tree in `dt_hr_tree_limited.svg`) and random forest | HR Analytics |
+| `exercise_project_5/` | KNN step 1 and step 2 | Pima Indians Diabetes / HR Analytics (3000 rows) |
 
 ## Datasets
-- Linear regression / SVR -> https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data (`vehicles.csv`, too big for GitHub: download it and put it next to the notebooks)
-- Classification (projects 2-5) -> https://www.kaggle.com/datasets/arashnic/hr-analytics-job-change-of-data-scientists (`aug_train.csv`, included in the repository)
-- KNN step 1 -> https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database (`diabetes.csv`, included in the repository)
+- `aug_train.csv` – https://www.kaggle.com/datasets/arashnic/hr-analytics-job-change-of-data-scientists
+- `diabetes.csv` – https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database
+- `vehicles.csv` – https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data (too big for GitHub: download it into `exercise_project_1/` and `exercise_project_3/`)
