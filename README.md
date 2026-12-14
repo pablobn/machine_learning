@@ -1,6 +1,6 @@
 # Machine Learning Methods – exercise projects
 
-Each folder has the notebooks of one exercise project and the data they use.
+Each folder has the notebooks of one exercise project. The data is in `data/`.
 
 | Folder | Notebooks | Dataset |
 |---|---|---|
@@ -10,6 +10,6 @@ Each folder has the notebooks of one exercise project and the data they use.
 | `exercise_project_4/` | Decision tree (tree in `dt_hr_tree_limited.svg`) and random forest | HR Analytics |
 | `exercise_project_5/` | KNN classification | HR Analytics (sample of 3000 rows) |
 
-## Datasets
+## Datasets (`data/`)
 - `aug_train.csv` – https://www.kaggle.com/datasets/arashnic/hr-analytics-job-change-of-data-scientists
-- `vehicles.csv` – https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data (too big for GitHub: download it into `exercise_project_1/` and `exercise_project_3/`)
+- `vehicles.csv` – https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data (too big for GitHub: download it into `data/`)
