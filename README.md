@@ -1,12 +1,14 @@
 # Machine Learning Methods – exercise projects
 
-| Project | Notebook | Dataset |
+| Project | Folder | Dataset |
 |---|---|---|
-| 1 – Linear regression | `linearregression_project_1.ipynb` | Craigslist used cars (regression, target `price`) |
-| 2 – Logistic regression | `logisticregression_project_2.ipynb` | HR Analytics – job change (classification, target `target`) |
-| 3 – SVM (regression) | `svm_project_3_regression.ipynb` | Craigslist used cars |
-| 3 – SVM (classification) | `svm_project_3_classification.ipynb` | HR Analytics – job change |
+| 1 – Linear regression | `project_1_linear_regression/` | Craigslist used cars (target `price`) |
+| 2 – Logistic regression | `project_2_logistic_regression/` | HR Analytics – job change (target `target`) |
+| 3 – SVM (regression and classification) | `project_3_svm/` | Craigslist used cars / HR Analytics |
+| 4 – Decision tree and random forest | `project_4_trees/` | HR Analytics |
+| 5 – KNN | `project_5_knn/` | Pima Indians Diabetes / HR Analytics (sample of 3000 rows) |
 
-## Datasets
-- Linear regression / SVR -> https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data (`vehicles.csv`, too big for GitHub: download it and put it next to the notebooks)
-- Logistic regression / SVC -> https://www.kaggle.com/datasets/arashnic/hr-analytics-job-change-of-data-scientists (`aug_train.csv`, included in the repository)
+## Datasets (`data/`)
+- `aug_train.csv` – https://www.kaggle.com/datasets/arashnic/hr-analytics-job-change-of-data-scientists
+- `diabetes.csv` – https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database
+- `vehicles.csv` – https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data (too big for GitHub: download it into `data/`)
